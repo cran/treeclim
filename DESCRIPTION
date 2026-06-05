@@ -1,14 +1,14 @@
 Package: treeclim
 Type: Package
 Title: Numerical Calibration of Proxy-Climate Relationships
-Version: 2.0.7.1
-Date: 2024-12-13
+Version: 2.0.8.0
+Date: 2026-06-04
 Authors@R: c(person("Christian", "Zang", role = c("aut", "cre", "cph", "trl"),
     email = "christian.zang@hswt.de"), person("Franco", "Biondi", role =
     c("ctb", "cph")))
-Depends: R (>= 3.0.2), base, stats, utils, Rcpp (>= 0.10.6)
-Imports: abind, plyr, ggplot2, lmtest, lmodel2, np, boot
-LinkingTo: Rcpp, RcppArmadillo (>= 0.4.000.2)
+Depends: R (>= 4.0)
+Imports: Rcpp, abind, plyr, ggplot2, lmtest, lmodel2, np, boot
+LinkingTo: Rcpp, RcppArmadillo
 Suggests: testthat (>= 2.99.0.9000)
 Description: Bootstrapped response and correlation functions,
     seasonal correlations and evaluation of reconstruction
@@ -17,13 +17,13 @@ Description: Bootstrapped response and correlation functions,
 NeedsCompilation: yes
 License: GPL-3
 LazyData: yes
-RoxygenNote: 7.3.2
 Encoding: UTF-8
 URL: https://github.com/cszang/treeclim
 BugReports: https://github.com/cszang/treeclim/issues
-Packaged: 2024-12-13 10:11:53 UTC; christian
+Config/roxygen2/version: 8.0.0
+Packaged: 2026-06-05 10:53:46 UTC; christian
 Author: Christian Zang [aut, cre, cph, trl],
   Franco Biondi [ctb, cph]
 Maintainer: Christian Zang <christian.zang@hswt.de>
 Repository: CRAN
-Date/Publication: 2024-12-16 16:20:02 UTC
+Date/Publication: 2026-06-05 11:10:02 UTC
